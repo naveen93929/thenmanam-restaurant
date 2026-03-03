@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thenmanam Restaurant | Authentic South Indian Non-Veg | Anna Nagar, Chennai</title>
+    <meta name="description" content="Thenmanam Restaurant in Anna Nagar, Chennai serves authentic South Indian non-vegetarian cuisine. Rated 4.5★ with 8,200+ reviews. Try our signature Mutton Biryani, Chicken Lollipop & Stick Chicken.">
+    <meta name="keywords" content="Thenmanam Restaurant, Anna Nagar restaurant, South Indian food Chennai, non-veg restaurant Chennai, mutton biryani Anna Nagar, chicken lollipop, stick chicken">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Thenmanam Restaurant | Authentic South Indian Non-Veg Cuisine">
+    <meta property="og:description" content="Discover the taste of Tamil Nadu. Authentic South Indian non-vegetarian cuisine in Anna Nagar, Chennai. 4.5★ rated with 8,200+ reviews.">
+    <meta property="og:image" content="images/hero-bg.png">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Thenmanam Restaurant",
+        "image": "images/hero-bg.png",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Plot 88, 5th Ave, V Block, Anna Nagar",
+            "addressLocality": "Chennai",
+            "addressRegion": "Tamil Nadu",
+            "postalCode": "600040",
+            "addressCountry": "IN"
+        },
+        "telephone": "+919888793337",
+        "servesCuisine": ["South Indian", "Non-Vegetarian", "Tamil Nadu"],
+        "priceRange": "₹₹",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "reviewCount": "8219"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+                "opens": "11:00",
+                "closes": "23:00"
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">🍛</span>
+                <span class="logo-text">Thenmanam</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                </button>
+                <a href="tel:+919888793337" class="nav-cta">
+                    <span class="cta-icon">📞</span>
+                    Order Now
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="Thenmanam Restaurant signature dishes spread" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-up">
+                <span class="badge-stars">★★★★½</span>
+                <span class="badge-text">4.5 (8,200+ Reviews)</span>
+            </div>
+            <h1 class="hero-title animate-fade-up delay-1">
+                <span class="title-accent">Thenmanam</span>
+                <span class="title-sub">Restaurant</span>
+            </h1>
+            <p class="hero-tagline animate-fade-up delay-2">Discover the Taste of Tamil Nadu</p>
+            <p class="hero-sub animate-fade-up delay-3">Authentic South Indian Non-Vegetarian Cuisine · Anna Nagar, Chennai</p>
+            <div class="hero-ctas animate-fade-up delay-4">
+                <a href="#order" class="btn btn-primary">
+                    <span>🛒</span> Order Online
+                </a>
+                <a href="#menu" class="btn btn-secondary">
+                    <span>📖</span> View Menu
+                </a>
+                <a href="https://maps.google.com/?q=Thenmanam+Restaurant+Anna+Nagar+Chennai" target="_blank" rel="noopener" class="btn btn-outline">
+                    <span>📍</span> Get Directions
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div class="about-img-wrapper">
+                        <img src="images/hero-bg.png" alt="Traditional South Indian cooking at Thenmanam" loading="lazy">
+                        <div class="about-img-accent"></div>
+                    </div>
+                    <div class="about-experience-badge">
+                        <span class="exp-number">15+</span>
+                        <span class="exp-text">Years of Culinary Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">A Culinary Legacy<br><em>Since 2009</em></h2>
+                    <p class="about-desc">Thenmanam Restaurant brings you the authentic flavors of Tamil Nadu right in the heart of Anna Nagar. Our name <strong>'Thenmanam'</strong> represents our commitment to serving traditional South Indian non-vegetarian delicacies prepared with time-honored recipes passed down through generations.</p>
+                    <p class="about-desc">Every dish at Thenmanam is a celebration of Tamil culinary heritage — from the aromatic spices hand-picked from local farms to the traditional cooking methods that infuse each bite with unmatched flavor.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🌿</span>
+                            <span class="highlight-text">Authentic Tamil Nadu Cuisine</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🔥</span>
+                            <span class="highlight-text">Traditional Cooking Methods</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🥬</span>
+                            <span class="highlight-text">Fresh Ingredients Daily</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">👨‍👩‍👧‍👦</span>
+                            <span class="highlight-text">Family-Friendly Environment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== MENU SECTION ===================== -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Taste the Tradition</span>
+                <h2 class="section-title">Our Signature Dishes</h2>
+                <p class="section-subtitle">Each dish tells a story of tradition and flavor</p>
+            </div>
+
+            <div class="menu-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="gravies">Gravies & Rice</button>
+                <button class="filter-btn" data-filter="meals">Meals & Bread</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- Card 1 -->
+                <div class="menu-card reveal" data-category="starters">
+                    <div class="menu-card-img">
+                        <img src="images/chicken-lollipop.png" alt="Chicken Lollipop" loading="lazy">
+                        <div class="menu-card-badge">⭐ Popular</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">13 reviews</span>
+                            <span class="meta-photos">📷 61 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Chicken Lollipop</h3>
+                        <p class="menu-card-desc">Crispy, spicy, and irresistibly delicious</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹220</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="menu-card reveal" data-category="gravies">
+                    <div class="menu-card-img">
+                        <img src="images/mutton-biryani.png" alt="Thenmanam Mutton Biryani" loading="lazy">
+                        <div class="menu-card-badge">⭐ Signature</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">Best Seller</span>
+                            <span class="meta-photos">📷 11 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Thenmanam Mutton Biryani</h3>
+                        <p class="menu-card-desc">Aromatic basmati rice with tender mutton pieces</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹350</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="menu-card reveal" data-category="starters">
+                    <div class="menu-card-img">
+                        <img src="images/stick-chicken.png" alt="Stick Chicken" loading="lazy">
+                        <div class="menu-card-badge">⭐ Must Try</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">18 reviews</span>
+                            <span class="meta-photos">📷 2 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Stick Chicken</h3>
+                        <p class="menu-card-desc">Signature skewered chicken with special spices</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹180</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="menu-card reveal" data-category="meals">
+                    <div class="menu-card-img">
+                        <img src="images/fish-meal.png" alt="Fish Meal" loading="lazy">
+                        <div class="menu-card-badge">⭐ Complete Meal</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">3 reviews</span>
+                            <span class="meta-photos">📷 4 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Fish Meal</h3>
+                        <p class="menu-card-desc">Complete South Indian fish curry meal</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹280</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="menu-card reveal" data-category="starters">
+                    <div class="menu-card-img">
+                        <img src="images/crab-lollipop.png" alt="Crab Lollipop" loading="lazy">
+                        <div class="menu-card-badge">⭐ Seafood</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">Special</span>
+                            <span class="meta-photos">📷 6 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Crab Lollipop (5 Pcs)</h3>
+                        <p class="menu-card-desc">Fresh crab meat with unique seasoning</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹320</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="menu-card reveal" data-category="gravies">
+                    <div class="menu-card-img placeholder-img" style="--ph-hue: 10;">
+                        <div class="menu-card-badge">⭐ Spicy</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">4 reviews</span>
+                            <span class="meta-photos">📷 2 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Chicken Chinthamani</h3>
+                        <p class="menu-card-desc">Traditional spicy chicken preparation</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹240</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="menu-card reveal" data-category="starters">
+                    <div class="menu-card-img placeholder-img" style="--ph-hue: 25;">
+                        <div class="menu-card-badge">⭐ Seafood</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">4 reviews</span>
+                            <span class="meta-photos">📷 1 photo</span>
+                        </div>
+                        <h3 class="menu-card-title">Stick Prawns</h3>
+                        <p class="menu-card-desc">Grilled prawns on skewers</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹290</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="menu-card reveal" data-category="meals">
+                    <div class="menu-card-img placeholder-img" style="--ph-hue: 40;">
+                        <div class="menu-card-badge">⭐ Classic</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">1 review</span>
+                            <span class="meta-photos">📷 3 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">2 Bun Parotta</h3>
+                        <p class="menu-card-desc">Flaky parotta perfect with curries</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹60</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="menu-card reveal" data-category="gravies">
+                    <div class="menu-card-img placeholder-img" style="--ph-hue: 35;">
+                        <div class="menu-card-badge">⭐ Combo</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">Recommended</span>
+                            <span class="meta-photos">📷 3 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Gravies & Nei Soru</h3>
+                        <p class="menu-card-desc">Ghee rice with assorted gravies</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹260</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="menu-card reveal" data-category="gravies">
+                    <div class="menu-card-img placeholder-img" style="--ph-hue: 5;">
+                        <div class="menu-card-badge">⭐ Traditional</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">Heritage</span>
+                            <span class="meta-photos">📷 2 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Nattukozhi Rasam</h3>
+                        <p class="menu-card-desc">Traditional country chicken soup</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹120</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="menu-card reveal" data-category="starters">
+                    <div class="menu-card-img placeholder-img" style="--ph-hue: 45;">
+                        <div class="menu-card-badge">⭐ Sweet & Spicy</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">New</span>
+                            <span class="meta-photos">📷 2 photos</span>
+                        </div>
+                        <h3 class="menu-card-title">Honey Chicken</h3>
+                        <p class="menu-card-desc">Sweet and savory chicken delicacy</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹250</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="menu-card reveal" data-category="gravies">
+                    <div class="menu-card-img placeholder-img" style="--ph-hue: 15;">
+                        <div class="menu-card-badge">⭐ Heritage</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-meta">
+                            <span class="meta-reviews">Traditional</span>
+                            <span class="meta-photos">📷 1 photo</span>
+                        </div>
+                        <h3 class="menu-card-title">Aatukaal Paya</h3>
+                        <p class="menu-card-desc">Traditional lamb trotters curry</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">₹200</span>
+                            <button class="menu-order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-view-all reveal">
+                <a href="#" class="btn btn-primary">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section class="features section" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Why Us</span>
+                <h2 class="section-title">The Thenmanam Experience</h2>
+                <p class="section-subtitle">What makes us the preferred choice for South Indian non-veg food lovers</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon">♾️</div>
+                    <h3>All You Can Eat</h3>
+                    <p>Unlimited servings of your favorite dishes</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Vegetarian Options</h3>
+                    <p>Delicious vegetarian delicacies available</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">👨‍👩‍👧</div>
+                    <h3>Family Friendly</h3>
+                    <p>High chairs available &amp; kid-friendly menu</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Service</h3>
+                    <p>No delay in serving, efficient staff</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Authentic Taste</h3>
+                    <p>Traditional Tamil Nadu recipes</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon">🏠</div>
+                    <h3>Homely Atmosphere</h3>
+                    <p>Warm, welcoming environment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== REVIEWS SECTION ===================== -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="reviews-content">
+                <div class="reviews-summary reveal">
+                    <div class="rating-big">
+                        <span class="rating-number">4.5</span>
+                        <div class="rating-stars">★★★★½</div>
+                        <span class="rating-count">8,219 reviews</span>
+                    </div>
+                    <div class="rating-bars">
+                        <div class="rating-bar-row">
+                            <span>5★</span>
+                            <div class="rating-bar"><div class="rating-bar-fill" style="width: 62%;"></div></div>
+                            <span>62%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>4★</span>
+                            <div class="rating-bar"><div class="rating-bar-fill" style="width: 22%;"></div></div>
+                            <span>22%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>3★</span>
+                            <div class="rating-bar"><div class="rating-bar-fill" style="width: 10%;"></div></div>
+                            <span>10%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>2★</span>
+                            <div class="rating-bar"><div class="rating-bar-fill" style="width: 4%;"></div></div>
+                            <span>4%</span>
+                        </div>
+                        <div class="rating-bar-row">
+                            <span>1★</span>
+                            <div class="rating-bar"><div class="rating-bar-fill" style="width: 2%;"></div></div>
+                            <span>2%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-carousel reveal" id="reviewsCarousel">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">"Tasty food. Apt service. No delay in serving. Customer friendly. The mutton biryani is absolutely divine — perfectly spiced and aromatic. Will definitely come back!"</p>
+                            <div class="review-author">
+                                <div class="author-avatar">NA</div>
+                                <div>
+                                    <strong>Nightingale Ashokan</strong>
+                                    <span>2 weeks ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">"The atmosphere is very homely and the service person was very kind. Food quality is exceptional — especially the stick chicken and chicken lollipop. A true gem in Anna Nagar."</p>
+                            <div class="review-author">
+                                <div class="author-avatar">AR</div>
+                                <div>
+                                    <strong>Alicia Roshini Sophia</strong>
+                                    <span>1 month ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">"Right place for pure south Indian non Veg meals. Dishes are perfect every visit. The nei soru with gravy combo is unmatched. Best non-veg restaurant in the area!"</p>
+                            <div class="review-author">
+                                <div class="author-avatar">EA</div>
+                                <div>
+                                    <strong>ERRAGUDLA ASHOK</strong>
+                                    <span>3 weeks ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">"We visit Thenmanam every weekend as a family. The kids love the chicken lollipop and we can't get enough of the fish meal. Consistent quality and great value for money."</p>
+                            <div class="review-author">
+                                <div class="author-avatar">SK</div>
+                                <div>
+                                    <strong>Suresh Kumar</strong>
+                                    <span>1 week ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">"If you are looking for authentic Tamil Nadu non-veg food, this is your place. The nattukozhi rasam is soul food. Traditional recipes with perfect execution every single time."</p>
+                            <div class="review-author">
+                                <div class="author-avatar">PM</div>
+                                <div>
+                                    <strong>Priya Mohan</strong>
+                                    <span>2 months ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous review">←</button>
+                        <div class="carousel-dots" id="carouselDots"></div>
+                        <button class="carousel-btn next" id="carouselNext" aria-label="Next review">→</button>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-cta reveal">
+                <a href="https://g.page/thenmanam/review" target="_blank" rel="noopener" class="btn btn-secondary">✍️ Write a Review</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== VISIT US (CONTACT) ===================== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Find Us</span>
+                <h2 class="section-title">Visit Thenmanam</h2>
+                <p class="section-subtitle">We're ready to serve you</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>Plot 88, 5th Ave, V Block,<br>Anna Nagar, Chennai,<br>Tamil Nadu 600040</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <a href="tel:+919888793337">098887 93337</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p class="status-open">● Open Now</p>
+                        </div>
+                    </div>
+                    <div class="hours-table">
+                        <div class="hours-row"><span>Monday</span><span>11:00 AM – 11:00 PM</span></div>
+                        <div class="hours-row"><span>Tuesday</span><span>11:00 AM – 11:00 PM</span></div>
+                        <div class="hours-row"><span>Wednesday</span><span>11:00 AM – 11:00 PM</span></div>
+                        <div class="hours-row"><span>Thursday</span><span>11:00 AM – 11:00 PM</span></div>
+                        <div class="hours-row"><span>Friday</span><span>11:00 AM – 11:00 PM</span></div>
+                        <div class="hours-row"><span>Saturday</span><span>11:00 AM – 11:00 PM</span></div>
+                        <div class="hours-row today"><span>Sunday</span><span>11:00 AM – 11:00 PM</span></div>
+                    </div>
+                    <div class="contact-actions">
+                        <a href="https://maps.google.com/?q=Thenmanam+Restaurant+Anna+Nagar+Chennai" target="_blank" rel="noopener" class="btn btn-primary">📍 Get Directions</a>
+                        <a href="tel:+919888793337" class="btn btn-secondary">📞 Call Now</a>
+                        <a href="https://wa.me/919888793337?text=Hi%20Thenmanam!%20I'd%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn btn-outline whatsapp-btn">💬 WhatsApp</a>
+                    </div>
+                </div>
+                <div class="contact-map reveal">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.0!2d80.2!3d13.09!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sThenmanam%20Restaurant!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        title="Thenmanam Restaurant Location"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== POPULAR TIMES ===================== -->
+    <section class="popular-times section" id="popular-times">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Plan Your Visit</span>
+                <h2 class="section-title">Popular Times</h2>
+                <p class="section-subtitle">Live updates on restaurant occupancy</p>
+            </div>
+            <div class="popular-times-content reveal">
+                <div class="day-selector" id="daySelector">
+                    <button class="day-btn" data-day="mon">Mon</button>
+                    <button class="day-btn" data-day="tue">Tue</button>
+                    <button class="day-btn" data-day="wed">Wed</button>
+                    <button class="day-btn" data-day="thu">Thu</button>
+                    <button class="day-btn" data-day="fri">Fri</button>
+                    <button class="day-btn" data-day="sat">Sat</button>
+                    <button class="day-btn active" data-day="sun">Sun</button>
+                </div>
+                <div class="times-chart" id="timesChart"></div>
+                <div class="times-info">
+                    <div class="times-live">
+                        <span class="live-dot"></span>
+                        <strong>Live:</strong> Moderately busy
+                    </div>
+                    <p>⏱️ Usually up to 15 mins wait · People typically spend 30 min to 1.5 hr here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Visual Journey</span>
+                <h2 class="section-title">1,223+ Photos & Counting</h2>
+                <p class="section-subtitle">A taste through the lens</p>
+            </div>
+            <div class="gallery-filters reveal">
+                <button class="filter-btn active" data-gallery-filter="all">All</button>
+                <button class="filter-btn" data-gallery-filter="food">Food</button>
+                <button class="filter-btn" data-gallery-filter="ambiance">Ambiance</button>
+            </div>
+            <div class="gallery-grid reveal" id="galleryGrid">
+                <div class="gallery-item" data-gallery-cat="food" data-index="0">
+                    <img src="images/chicken-lollipop.png" alt="Chicken Lollipop at Thenmanam" loading="lazy">
+                </div>
+                <div class="gallery-item tall" data-gallery-cat="food" data-index="1">
+                    <img src="images/mutton-biryani.png" alt="Mutton Biryani at Thenmanam" loading="lazy">
+                </div>
+                <div class="gallery-item" data-gallery-cat="food" data-index="2">
+                    <img src="images/stick-chicken.png" alt="Stick Chicken at Thenmanam" loading="lazy">
+                </div>
+                <div class="gallery-item wide" data-gallery-cat="ambiance" data-index="3">
+                    <img src="images/hero-bg.png" alt="Thenmanam Restaurant food spread" loading="lazy">
+                </div>
+                <div class="gallery-item" data-gallery-cat="food" data-index="4">
+                    <img src="images/fish-meal.png" alt="Fish Meal at Thenmanam" loading="lazy">
+                </div>
+                <div class="gallery-item" data-gallery-cat="food" data-index="5">
+                    <img src="images/crab-lollipop.png" alt="Crab Lollipop at Thenmanam" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery preview" id="lightboxImg">
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">›</button>
+    </div>
+
+    <!-- ===================== SOCIAL & ORDER ONLINE ===================== -->
+    <section class="social-order section" id="order">
+        <div class="container">
+            <div class="social-order-grid">
+                <div class="order-section reveal">
+                    <span class="section-label">Crave at Home?</span>
+                    <h2 class="section-title">Order Your Favorites Online</h2>
+                    <p class="section-subtitle">Available on your favorite platforms</p>
+                    <div class="order-platforms">
+                        <a href="https://www.zomato.com/chennai/thenmanam-anna-nagar-west" target="_blank" rel="noopener" class="platform-card zomato">
+                            <div class="platform-logo">Z</div>
+                            <div>
+                                <strong>Zomato</strong>
+                                <span>Thenmanam, Anna Nagar West</span>
+                            </div>
+                            <span class="platform-arrow">→</span>
+                        </a>
+                        <a href="#" class="platform-card swiggy">
+                            <div class="platform-logo">S</div>
+                            <div>
+                                <strong>Swiggy</strong>
+                                <span>Order with free delivery</span>
+                            </div>
+                            <span class="platform-arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="social-section reveal">
+                    <span class="section-label">Stay Connected</span>
+                    <h2 class="section-title">Follow Our Journey</h2>
+                    <p class="social-quote">"Thenmanam Non-Veg Restaurant — Discover the taste of Tamil Nadu. Come explore the culinary legacy."</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/thenmanam" target="_blank" rel="noopener" class="social-link instagram" aria-label="Instagram">
+                            <span class="social-icon">📸</span>
+                            <span>@thenmanam</span>
+                        </a>
+                        <a href="#" class="social-link facebook" aria-label="Facebook">
+                            <span class="social-icon">📘</span>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-link youtube" aria-label="YouTube">
+                            <span class="social-icon">▶️</span>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🍛</span>
+                        <span class="logo-text">Thenmanam</span>
+                    </div>
+                    <p class="footer-tagline">Discover the Taste of Tamil Nadu</p>
+                    <p class="footer-desc">Authentic South Indian non-vegetarian cuisine in the heart of Anna Nagar, Chennai. Serving traditional flavors since 2009.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#order">Order Online</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 Plot 88, 5th Ave, V Block, Anna Nagar</li>
+                        <li>📞 <a href="tel:+919888793337">098887 93337</a></li>
+                        <li>🕐 11 AM – 11 PM (All days)</li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/thenmanam" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Thenmanam Restaurant. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Suggest an edit</a>
+                    <span>|</span>
+                    <a href="#">Own this business?</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
